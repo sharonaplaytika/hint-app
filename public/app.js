@@ -266,9 +266,8 @@ const SYNONYM_MAP = {
   tiger: ["timmy"],
   timmy: ["tiger"],
 
-  toucan: ["tucan", "parrot"],
-  parrot: ["tucan", "toucan"],
-  tucan: ["toucan", "parrot"],
+  toucan: ["tucan"],
+  tucan: ["toucan"],
 
   beaver: ["woody"],
   woody: ["beaver"],
@@ -434,7 +433,7 @@ const ANIMAL_CATALOG = [
   { id: "rob", name: "Rob", emoji: "🦝", terms: ["rob", "lemur", "raccoon"] },
   { id: "ruddy", name: "Ruddy", emoji: "🦌", terms: ["ruddy", "moose"] },
   { id: "timmy", name: "Timmy", emoji: "🐯", terms: ["timmy", "tiger"] },
-  { id: "tucan", name: "Tucan", emoji: "🦜", terms: ["tucan", "toucan", "parrot"] },
+  { id: "tucan", name: "Tucan", emoji: "🦜", terms: ["tucan", "toucan"] },
   { id: "woody", name: "Woody", emoji: "🦫", terms: ["woody", "beaver"] },
   { id: "sandy", name: "Sandy", emoji: "🐿️", terms: ["sandy", "squirrel"] },
   { id: "oliver", name: "Oliver", emoji: "🐹", terms: ["oliver", "hamster", "guinea pig", "gopher"] },
