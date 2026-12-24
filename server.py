@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
+THUMBS_DIR = PUBLIC / "thumbs"
+CDN_BASE = "https://raw.githubusercontent.com/sharonaplaytika/hint-app/main/public/thumbs"
 GRID = ROOT / "data" / "grid.json"
 SUGGESTIONS = ROOT / "data" / "suggestions.json"
 STUDIO_FILE = Path.home() / ".cursor" / "fal-ai-proxy-state" / "default-studio.txt"
@@ -76,6 +78,25 @@ def call_fal(prompt):
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(PUBLIC), **kwargs)
+
+    def translate_path(self, path):
+        local_target = Path(super().translate_path(path))
+        if not local_target.exists() and "/thumbs/" in path:
+            filename = path.split("/thumbs/")[-1].split("?")[0]
+            cached_file = THUMBS_DIR / filename
+            if cached_file.exists():
+                return str(cached_file)
+            try:
+                THUMBS_DIR.mkdir(parents=True, exist_ok=True)
+                remote_url = f"{CDN_BASE}/{filename}"
+                req = urllib.request.Request(remote_url, headers={"User-Agent": "Hint"})
+                with urllib.request.urlopen(req, timeout=10) as resp:
+                    if resp.status == 200:
+                        cached_file.write_bytes(resp.read())
+                        return str(cached_file)
+            except Exception as e:
+                print(f"[Hint Server] Failed to fetch remote thumb {filename}: {e}")
+        return str(local_target)
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
