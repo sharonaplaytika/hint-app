@@ -566,7 +566,7 @@ async function init() {
     fillSelect($("themeSelect"), activeThemes(), "Any theme");
     fillSelect($("contentSelect"), state.grid.contents || [], "Any content type");
     fillSelect($("elementContentSelect"), state.grid.contents || [], "All content types");
-    fillSelect($("animalContentSelect"), state.grid.contents || [], "All content types");
+    if ($("animalContentSelect")) fillSelect($("animalContentSelect"), state.grid.contents || [], "All content types");
 
     initAnimalChips();
     if ($("animalSearchBtn")) $("animalSearchBtn").addEventListener("click", searchAnimal);
