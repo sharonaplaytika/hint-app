@@ -288,8 +288,10 @@ function termMatchesHaystack(term, words) {
     for (const s of termStems) {
       if (wordStems.has(s)) return true;
     }
-    if (term.length >= 4 && word.includes(term)) return true;
-    if (word.length >= 4 && term.includes(word)) return true;
+    // Substring matching: only for longer words (>=5 chars) and only if prefix match (starts with)
+    // to prevent false positives like 'phil' inside 'uphill'
+    if (term.length >= 5 && word.startsWith(term)) return true;
+    if (word.length >= 5 && term.startsWith(word)) return true;
   }
   return false;
 }

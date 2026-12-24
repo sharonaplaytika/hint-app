@@ -1,9 +1,24 @@
 [
   {
+    "id": "sugg-1798117424433",
+    "title": "Tag correction: Quest - Reverse Quests Path Promotion · Tour De France",
+    "description": "Image: thumbs/t1r-1456.webp?v=6\nRequested correction:\n- Suggested tags / character name:\n- Incorrect tags to remove: no phill",
+    "status": "done",
+    "author": "Sharon",
+    "createdAt": "2026-12-24T13:03:44Z",
+    "comments": [
+      {
+        "author": "Sharona (via Cursor)",
+        "text": "טופל: המילה 'phil' תפסה בטעות את המילה 'uphill' בתיאור. עודכן אלגוריתם החיפוש כך שלא יתפוס מחרוזות חלקיות קצרות בתוך מילים אחרות.",
+        "createdAt": "2026-12-24T13:28:00Z"
+      }
+    ]
+  },
+  {
     "id": "sugg-1798105406210",
     "title": "add a favorite option",
     "description": "",
-    "status": "new",
+    "status": "done",
     "author": "Sharon",
     "createdAt": "2026-12-24T09:43:26Z",
     "comments": []
