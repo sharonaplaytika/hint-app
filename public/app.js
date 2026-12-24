@@ -273,19 +273,6 @@ const SYNONYM_MAP = {
   cookies: ["cookie", "biscuit", "biscuits"],
 };
 
-  hippo: ["hippopotamus", "gina"],
-  gina: ["hippo"],
-
-  elephant: ["phil"],
-  phil: ["elephant"],
-
-  toucan: ["tucan", "bird"],
-  tucan: ["toucan", "bird"],
-
-  cookie: ["cookies", "biscuit", "biscuits"],
-  cookies: ["cookie", "biscuit", "biscuits"],
-};
-
 function scoreMatch(textPart, tagsPart, descPart, terms) {
   let score = 0;
   const textWords = tokenize(textPart);
