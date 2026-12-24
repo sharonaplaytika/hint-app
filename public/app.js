@@ -82,7 +82,10 @@ function renderResults(items, emptyText) {
       ? `<div class="thumbs-wrap"><button type="button" class="thumbs-nav thumbs-prev hidden" aria-label="Scroll left">‹</button><div class="thumbs" data-key="${escapeHtml(key)}" data-caption="${escapeHtml(caption)}">${images.map((src, idx) => `<img class="thumb" src="${escapeHtml(thumbUrl(src))}" alt="${escapeHtml(caption)}" data-index="${idx}" title="Click to enlarge" />`).join("")}</div><button type="button" class="thumbs-nav thumbs-next hidden" aria-label="Scroll right">›</button></div>`
       : `<div class="thumb missing">No picture yet</div>`;
     const action = cell
-      ? `<a class="open" href="${BOARD}?moveToWidget=${cell.widgetId}" target="_blank" rel="noreferrer">Open Miro</a>`
+      ? `<div class="btn-group">
+          <a class="open" href="${BOARD}?moveToWidget=${cell.widgetId}" target="_blank" rel="noreferrer">Open Miro</a>
+          ${cell.dropboxUrl ? `<a class="open open-dropbox" href="${escapeHtml(cell.dropboxUrl)}" target="_blank" rel="noreferrer">Open Dropbox</a>` : ""}
+        </div>`
       : `<span class="pending">This square is not mapped yet</span>`;
     return `
       <article class="card">
@@ -205,7 +208,7 @@ function tokenize(text) {
 }
 
 const SYNONYM_MAP = {
-  // Animals & Coins Character Taxonomy & Species
+  // Animals & Coins Character Taxonomy & Species (Individual mappings)
   chicken: ["hen", "rooster", "chick", "elvis"],
   hen: ["chicken", "rooster", "elvis"],
   rooster: ["chicken", "hen", "elvis"],
@@ -217,21 +220,23 @@ const SYNONYM_MAP = {
   bear: ["harry"],
   harry: ["bear"],
 
-  tiger: ["timmy", "cat"],
+  tiger: ["timmy"],
   timmy: ["tiger"],
 
-  lion: ["leon", "rob"],
+  lion: ["leon"],
   leon: ["lion"],
+
+  rob: ["bandit lion", "rob"],
 
   fox: ["kevin", "coyote"],
   kevin: ["fox", "coyote"],
   coyote: ["kevin", "fox"],
 
-  deer: ["moose", "reindeer", "donna", "roger", "fawn"],
-  moose: ["deer", "reindeer", "donna", "roger"],
-  reindeer: ["deer", "moose", "donna", "roger"],
-  donna: ["deer", "reindeer", "moose"],
-  roger: ["deer", "moose"],
+  reindeer: ["donna"],
+  donna: ["reindeer", "donna-galore", "donna-xmas"],
+
+  moose: ["roger"],
+  roger: ["moose"],
 
   bunny: ["rabbit", "hare", "danny"],
   rabbit: ["bunny", "hare", "danny"],
@@ -239,6 +244,34 @@ const SYNONYM_MAP = {
 
   giraffe: ["sarah"],
   sarah: ["giraffe"],
+
+  hippo: ["hippopotamus", "gina"],
+  gina: ["hippo"],
+
+  elephant: ["phil"],
+  phil: ["elephant"],
+
+  cat: ["christy", "kitten"],
+  christy: ["cat", "kitten"],
+
+  turtle: ["taylor"],
+  taylor: ["turtle"],
+
+  squirrel: ["sandy"],
+  sandy: ["squirrel"],
+
+  monkey: ["oliver", "chimp", "chimpanzee"],
+  oliver: ["monkey", "chimp"],
+
+  eagle: ["edward"],
+  edward: ["eagle"],
+
+  toucan: ["tucan"],
+  tucan: ["toucan"],
+
+  cookie: ["cookies", "biscuit", "biscuits"],
+  cookies: ["cookie", "biscuit", "biscuits"],
+};
 
   hippo: ["hippopotamus", "gina"],
   gina: ["hippo"],
@@ -386,15 +419,22 @@ function searchElement() {
 const ANIMAL_CATALOG = [
   { id: "sammy", name: "Sammy", emoji: "🦉", terms: ["sammy", "owl"] },
   { id: "harry", name: "Harry", emoji: "🐻", terms: ["harry", "bear"] },
-  { id: "donna", name: "Donna / Roger", emoji: "🦌", terms: ["donna", "roger", "deer", "moose", "reindeer"] },
+  { id: "donna", name: "Donna", emoji: "🦌", terms: ["donna", "reindeer", "donna-galore", "donna-xmas"] },
+  { id: "roger", name: "Roger", emoji: "🦌", terms: ["roger", "moose"] },
   { id: "elvis", name: "Elvis", emoji: "🐔", terms: ["elvis", "chicken", "rooster", "hen"] },
   { id: "timmy", name: "Timmy", emoji: "🐯", terms: ["timmy", "tiger"] },
   { id: "danny", name: "Danny", emoji: "🐰", terms: ["danny", "bunny", "rabbit"] },
-  { id: "leon", name: "Leon / Rob", emoji: "🦁", terms: ["leon", "rob", "lion"] },
+  { id: "leon", name: "Leon", emoji: "🦁", terms: ["leon", "lion"] },
+  { id: "rob", name: "Rob", emoji: "🦁", terms: ["rob", "bandit"] },
   { id: "sarah", name: "Sarah", emoji: "🦒", terms: ["sarah", "giraffe"] },
-  { id: "gina", name: "Gina", emoji: "🦛", terms: ["gina", "hippo"] },
-  { id: "kevin", name: "Kevin", emoji: "🦊", terms: ["kevin", "coyote", "fox"] },
+  { id: "gina", name: "Gina", emoji: "🦛", terms: ["gina", "hippo", "hippopotamus"] },
+  { id: "kevin", name: "Kevin", emoji: "🦊", terms: ["kevin", "fox", "coyote"] },
   { id: "phil", name: "Phil", emoji: "🐘", terms: ["phil", "elephant"] },
+  { id: "christy", name: "Christy", emoji: "🐱", terms: ["christy", "cat", "kitten"] },
+  { id: "taylor", name: "Taylor", emoji: "🐢", terms: ["taylor", "turtle"] },
+  { id: "sandy", name: "Sandy", emoji: "🐿️", terms: ["sandy", "squirrel"] },
+  { id: "oliver", name: "Oliver", emoji: "🐵", terms: ["oliver", "monkey", "chimp"] },
+  { id: "edward", name: "Edward", emoji: "🦅", terms: ["edward", "eagle"] },
   { id: "tucan", name: "Tucan", emoji: "🦜", terms: ["tucan", "toucan"] },
 ];
 
@@ -402,7 +442,7 @@ function initAnimalChips() {
   const container = $("animalChips");
   if (!container) return;
   container.innerHTML = ANIMAL_CATALOG.map((a) => `
-    <button class="animal-chip" type="button" data-animal="${escapeHtml(a.id)}" data-terms="${escapeHtml(a.terms.join(","))}">
+    <button class="animal-chip" type="button" data-animal="${escapeHtml(a.id)}">
       <span>${a.emoji}</span>
       <span>${escapeHtml(a.name)}</span>
     </button>
@@ -428,7 +468,6 @@ function initAnimalChips() {
 function searchAnimal() {
   const select = $("animalSelect");
   const animalId = select ? select.value : "";
-  const contentId = $("animalContentSelect") ? $("animalContentSelect").value : "";
 
   // Update chip active state to match select
   const chips = document.querySelectorAll(".animal-chip");
@@ -448,7 +487,6 @@ function searchAnimal() {
 
   Object.entries(state.cells).forEach(([key, cell]) => {
     const [cid, tid] = key.split("|");
-    if (contentId && cid !== contentId) return;
     const allImages = cell.images || (cell.image ? [cell.image] : []);
 
     let cellMaxScore = 0;
@@ -462,7 +500,7 @@ function searchAnimal() {
       const haystack = `${textPart} ${tagsPart} ${descPart}`.toLowerCase();
       const words = tokenize(haystack);
 
-      // Matches if ANY of the character's alias terms match
+      // Matches if ANY of the character's distinct terms match
       const hasMatch = terms.some((term) => termMatchesHaystack(term, words));
       if (hasMatch) {
         matched.push(src);
@@ -546,7 +584,6 @@ async function init() {
     initAnimalChips();
     if ($("animalSearchBtn")) $("animalSearchBtn").addEventListener("click", searchAnimal);
     if ($("animalSelect")) $("animalSelect").addEventListener("change", searchAnimal);
-    if ($("animalContentSelect")) $("animalContentSelect").addEventListener("change", searchAnimal);
 
     let savedTable = "special";
     try { savedTable = localStorage.getItem("hint-table") || "special"; } catch (_) {}

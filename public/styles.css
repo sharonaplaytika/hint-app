@@ -440,6 +440,12 @@ body {
   padding: 2px 8px;
   color: var(--muted);
 }
+.btn-group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
 .open {
   color: var(--accent-text);
   background: var(--accent);
@@ -449,6 +455,21 @@ body {
   font-size: 13px;
   font-weight: 700;
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+.open:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+.open-dropbox {
+  background: #0061fe;
+  color: #ffffff;
+}
+.open-dropbox:hover {
+  background: #0051d5;
 }
 .empty {
   border: 1px dashed var(--border);
