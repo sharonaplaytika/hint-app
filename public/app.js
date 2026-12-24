@@ -208,66 +208,79 @@ function tokenize(text) {
 }
 
 const SYNONYM_MAP = {
-  // Animals & Coins Character Taxonomy & Species (Individual mappings)
-  chicken: ["hen", "rooster", "chick", "elvis"],
-  hen: ["chicken", "rooster", "elvis"],
-  rooster: ["chicken", "hen", "elvis"],
-  elvis: ["rooster", "chicken", "hen"],
-
-  owl: ["sammy", "bird"],
-  sammy: ["owl"],
-
+  // Canonical Animals & Coins Character Taxonomy
   bear: ["harry"],
   harry: ["bear"],
 
-  tiger: ["timmy"],
-  timmy: ["tiger"],
+  deer: ["donna", "fawn"],
+  donna: ["deer", "fawn"],
 
-  lion: ["leon"],
-  leon: ["lion"],
+  fox: ["roger"],
+  roger: ["fox"],
 
-  rob: ["bandit lion", "rob"],
+  pig: ["kevin", "piglet"],
+  kevin: ["pig", "piglet"],
 
-  fox: ["kevin", "coyote"],
-  kevin: ["fox", "coyote"],
-  coyote: ["kevin", "fox"],
+  bull: ["edward", "ox"],
+  ox: ["edward", "bull"],
+  edward: ["bull", "ox"],
 
-  reindeer: ["donna"],
-  donna: ["reindeer", "donna-galore", "donna-xmas"],
+  turkey: ["christy"],
+  fowl: ["christy", "turkey"],
+  christy: ["turkey", "fowl"],
 
-  moose: ["roger"],
-  roger: ["moose"],
+  gorilla: ["taylor", "ape"],
+  taylor: ["gorilla", "ape"],
 
-  bunny: ["rabbit", "hare", "danny"],
-  rabbit: ["bunny", "hare", "danny"],
-  danny: ["bunny", "rabbit"],
+  hippo: ["gina", "hippopotamus"],
+  gina: ["hippo", "hippopotamus"],
 
-  giraffe: ["sarah"],
-  sarah: ["giraffe"],
+  horse: ["elvis", "pony", "colt", "stallion"],
+  pony: ["elvis", "horse"],
+  elvis: ["horse", "pony", "colt", "stallion"],
 
-  hippo: ["hippopotamus", "gina"],
-  gina: ["hippo"],
+  crocodile: ["seth", "alligator", "croc"],
+  alligator: ["seth", "crocodile", "croc"],
+  seth: ["crocodile", "alligator", "croc"],
+
+  rabbit: ["danny", "bunny", "hare"],
+  bunny: ["danny", "rabbit", "hare"],
+  danny: ["rabbit", "bunny", "hare"],
 
   elephant: ["phil"],
   phil: ["elephant"],
 
-  cat: ["christy", "kitten"],
-  christy: ["cat", "kitten"],
+  giraffe: ["sarah"],
+  sarah: ["giraffe"],
 
-  turtle: ["taylor"],
-  taylor: ["turtle"],
+  lion: ["leon"],
+  leon: ["lion"],
+
+  lemur: ["rob", "raccoon"],
+  raccoon: ["rob", "lemur"],
+  rob: ["lemur", "raccoon"],
+
+  moose: ["ruddy"],
+  ruddy: ["moose"],
+
+  tiger: ["timmy"],
+  timmy: ["tiger"],
+
+  toucan: ["tucan", "parrot"],
+  parrot: ["tucan", "toucan"],
+  tucan: ["toucan", "parrot"],
+
+  beaver: ["woody"],
+  woody: ["beaver"],
 
   squirrel: ["sandy"],
   sandy: ["squirrel"],
 
-  monkey: ["oliver", "chimp", "chimpanzee"],
-  oliver: ["monkey", "chimp"],
+  hamster: ["oliver", "guinea pig", "gopher"],
+  oliver: ["hamster", "guinea pig", "gopher"],
 
-  eagle: ["edward"],
-  edward: ["eagle"],
-
-  toucan: ["tucan"],
-  tucan: ["toucan"],
+  owl: ["sammy"],
+  sammy: ["owl"],
 
   cookie: ["cookies", "biscuit", "biscuits"],
   cookies: ["cookie", "biscuit", "biscuits"],
@@ -404,25 +417,28 @@ function searchElement() {
 }
 
 const ANIMAL_CATALOG = [
-  { id: "sammy", name: "Sammy", emoji: "🦉", terms: ["sammy", "owl"] },
   { id: "harry", name: "Harry", emoji: "🐻", terms: ["harry", "bear"] },
-  { id: "donna", name: "Donna", emoji: "🦌", terms: ["donna", "reindeer", "donna-galore", "donna-xmas"] },
-  { id: "roger", name: "Roger", emoji: "🦌", terms: ["roger", "moose"] },
-  { id: "elvis", name: "Elvis", emoji: "🐔", terms: ["elvis", "chicken", "rooster", "hen"] },
-  { id: "timmy", name: "Timmy", emoji: "🐯", terms: ["timmy", "tiger"] },
-  { id: "danny", name: "Danny", emoji: "🐰", terms: ["danny", "bunny", "rabbit"] },
-  { id: "leon", name: "Leon", emoji: "🦁", terms: ["leon", "lion"] },
-  { id: "rob", name: "Rob", emoji: "🦁", terms: ["rob", "bandit"] },
-  { id: "sarah", name: "Sarah", emoji: "🦒", terms: ["sarah", "giraffe"] },
+  { id: "donna", name: "Donna", emoji: "🦌", terms: ["donna", "deer", "fawn"] },
+  { id: "roger", name: "Roger", emoji: "🦊", terms: ["roger", "fox"] },
+  { id: "kevin", name: "Kevin", emoji: "🐷", terms: ["kevin", "pig", "piglet"] },
+  { id: "edward", name: "Edward", emoji: "🐂", terms: ["edward", "bull", "ox"] },
+  { id: "christy", name: "Christy", emoji: "🦃", terms: ["christy", "turkey", "fowl"] },
+  { id: "taylor", name: "Taylor", emoji: "🦍", terms: ["taylor", "gorilla", "ape"] },
   { id: "gina", name: "Gina", emoji: "🦛", terms: ["gina", "hippo", "hippopotamus"] },
-  { id: "kevin", name: "Kevin", emoji: "🦊", terms: ["kevin", "fox", "coyote"] },
+  { id: "elvis", name: "Elvis", emoji: "🐴", terms: ["elvis", "horse", "pony", "colt", "stallion"] },
+  { id: "seth", name: "Seth", emoji: "🐊", terms: ["seth", "crocodile", "alligator", "croc"] },
+  { id: "danny", name: "Danny", emoji: "🐰", terms: ["danny", "rabbit", "bunny", "hare"] },
   { id: "phil", name: "Phil", emoji: "🐘", terms: ["phil", "elephant"] },
-  { id: "christy", name: "Christy", emoji: "🐱", terms: ["christy", "cat", "kitten"] },
-  { id: "taylor", name: "Taylor", emoji: "🐢", terms: ["taylor", "turtle"] },
+  { id: "sarah", name: "Sarah", emoji: "🦒", terms: ["sarah", "giraffe"] },
+  { id: "leon", name: "Leon", emoji: "🦁", terms: ["leon", "lion"] },
+  { id: "rob", name: "Rob", emoji: "🦝", terms: ["rob", "lemur", "raccoon"] },
+  { id: "ruddy", name: "Ruddy", emoji: "🦌", terms: ["ruddy", "moose"] },
+  { id: "timmy", name: "Timmy", emoji: "🐯", terms: ["timmy", "tiger"] },
+  { id: "tucan", name: "Tucan", emoji: "🦜", terms: ["tucan", "toucan", "parrot"] },
+  { id: "woody", name: "Woody", emoji: "🦫", terms: ["woody", "beaver"] },
   { id: "sandy", name: "Sandy", emoji: "🐿️", terms: ["sandy", "squirrel"] },
-  { id: "oliver", name: "Oliver", emoji: "🐵", terms: ["oliver", "monkey", "chimp"] },
-  { id: "edward", name: "Edward", emoji: "🦅", terms: ["edward", "eagle"] },
-  { id: "tucan", name: "Tucan", emoji: "🦜", terms: ["tucan", "toucan"] },
+  { id: "oliver", name: "Oliver", emoji: "🐹", terms: ["oliver", "hamster", "guinea pig", "gopher"] },
+  { id: "sammy", name: "Sammy", emoji: "🦉", terms: ["sammy", "owl"] },
 ];
 
 function initAnimalChips() {
