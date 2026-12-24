@@ -1,0 +1,13 @@
+{
+  "total_batch_items": 3474,
+  "completed_items": 3000,
+  "pct_completed": 86.4,
+  "remaining_slice": [
+    3200,
+    3474
+  ],
+  "remaining_indices": "3201..3474",
+  "remaining_count": 274,
+  "current_screens_in_hint": 3037,
+  "current_cells_in_hint": 1120
+}

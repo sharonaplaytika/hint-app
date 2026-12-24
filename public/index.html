@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hint — Search the content table</title>
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <script src="app.js?v=16"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3.5 16C6.2 10.7 10.7 8 16 8C21.3 8 25.8 10.7 28.5 16C25.8 21.3 21.3 24 16 24C10.7 24 6.2 21.3 3.5 16Z" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="4.2" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>Hint</h1>
+        <p class="subtitle">search. find.</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="suggestionsBtn" class="pill suggestions-pill" type="button" aria-label="Suggestions">
+        <span>Suggestions</span>
+        <span id="suggestionsBadge" class="rdn-dot hidden" aria-label="New suggestions"></span>
+      </button>
+      <button id="themeToggle" class="pill" type="button">Light</button>
+      <a id="boardLink" class="pill" href="#" target="_blank" rel="noreferrer">Open the table</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <button id="tableSwitch" class="table-switch" type="button" role="switch" aria-checked="false" aria-label="Switch table">
+      <span class="table-switch-knob"></span>
+    </button>
+    <h2 id="tableTitle" class="table-title">Table 1 - special themes</h2>
+    <div class="modes">
+      <button class="mode active" data-mode="table">Theme &amp; type</button>
+      <button class="mode" data-mode="element">Text &amp; image</button>
+      <button class="mode" data-mode="animal">🐾 Game Animals</button>
+    </div>
+
+    <section id="mode-table" class="panel">
+      <div class="search-row">
+        <label class="field grow">
+          <span>Theme, from the top of the table</span>
+          <select id="themeSelect" class="select-input"></select>
+        </label>
+        <label class="field grow">
+          <span>Content type, from the left of the table</span>
+          <select id="contentSelect" class="select-input"></select>
+        </label>
+        <button id="tableSearchBtn" class="btn btn-primary">Search</button>
+      </div>
+    </section>
+
+    <section id="mode-animal" class="panel hidden">
+      <div class="animal-chips-bar" role="group" aria-label="Game Animals Quick Select">
+        <span class="scope-label">Quick select:</span>
+        <div id="animalChips" class="animal-chips"></div>
+      </div>
+      <div class="search-row">
+        <label class="field grow">
+          <span>Select an Animal Character</span>
+          <select id="animalSelect" class="select-input">
+            <option value="">-- Choose a character --</option>
+            <option value="sammy" data-terms="sammy,owl">🦉 Sammy (Owl / ינשוף)</option>
+            <option value="harry" data-terms="harry,bear">🐻 Harry (Bear / דוב)</option>
+            <option value="donna" data-terms="donna,roger,deer,moose,reindeer">🦌 Donna &amp; Roger (Deer / Moose / אייל)</option>
+            <option value="elvis" data-terms="elvis,chicken,rooster,hen">🐔 Elvis (Chicken / Rooster / תרנגול)</option>
+            <option value="timmy" data-terms="timmy,tiger">🐯 Timmy (Tiger / טיגריס)</option>
+            <option value="danny" data-terms="danny,bunny,rabbit">🐰 Danny (Bunny / Rabbit / ארנב)</option>
+            <option value="leon" data-terms="leon,rob,lion">🦁 Leon &amp; Rob (Lion / אריה)</option>
+            <option value="sarah" data-terms="sarah,giraffe">🦒 Sarah (Giraffe / ג׳ירפה)</option>
+            <option value="gina" data-terms="gina,hippo">🦛 Gina (Hippo / היפופוטם)</option>
+            <option value="kevin" data-terms="kevin,coyote,fox">🦊 Kevin (Fox / Coyote / שועל)</option>
+            <option value="phil" data-terms="phil,elephant">🐘 Phil (Elephant / פיל)</option>
+            <option value="tucan" data-terms="tucan,toucan">🦜 Tucan (Toucan / טוקאן)</option>
+          </select>
+        </label>
+        <label class="field grow">
+          <span>Limit to a content type (optional)</span>
+          <select id="animalContentSelect" class="select-input"></select>
+        </label>
+        <button id="animalSearchBtn" class="btn btn-primary">Search</button>
+      </div>
+      <p class="source-note">Finds all popups starring the selected Animals &amp; Coins character across the current table.</p>
+    </section>
+
+    <section id="mode-element" class="panel hidden">
+      <div class="scope-row" role="group" aria-label="Search scope">
+        <span class="scope-label">Search in:</span>
+        <button class="scope-pill active" type="button" data-scope="all">All</button>
+        <button class="scope-pill" type="button" data-scope="text">Text</button>
+        <button class="scope-pill" type="button" data-scope="image">Image</button>
+      </div>
+      <div class="search-row">
+        <label class="field grow">
+          <span id="elementInputLabel">Words to search</span>
+          <input id="elementInput" class="text-input" type="text" placeholder="balloons, new, clock, sale…" />
+        </label>
+        <label class="field grow">
+          <span>Limit to a content type</span>
+          <select id="elementContentSelect" class="select-input"></select>
+        </label>
+        <button id="elementSearchBtn" class="btn btn-primary">Search</button>
+      </div>
+      <p id="elementScopeNote" class="source-note">Searches both written text on the popup and visual elements in the image.</p>
+    </section>
+
+    <p id="resultCount" class="source-note"></p>
+    <div id="results" class="results"></div>
+  </main>
+
+  <button id="scrollToTop" class="scroll-to-top hidden" type="button" aria-label="Scroll to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Enlarged image">
+    <div id="lightboxBackdrop" class="lightbox-backdrop"></div>
+    <div class="lightbox-card">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close">×</button>
+      <div class="lightbox-stage">
+        <button id="lightboxPrev" class="lightbox-nav hidden" type="button" aria-label="Previous image">‹</button>
+        <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+        <button id="lightboxNext" class="lightbox-nav hidden" type="button" aria-label="Next image">›</button>
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+        <button id="lightboxReportBtn" class="pill pill-sm lightbox-report-btn" type="button" title="Report inaccurate tag or suggest a fix">
+          <span>✎ Report / Suggest Tag</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="suggestionsModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Team Suggestions">
+    <div id="suggestionsBackdrop" class="modal-backdrop"></div>
+    <div class="modal-card suggestions-card">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <h2>Team Suggestions</h2>
+          <p class="modal-subtitle">Propose ideas, track implementation status, and discuss with the team.</p>
+        </div>
+        <button id="suggestionsClose" class="modal-close-btn" type="button" aria-label="Close">×</button>
+      </header>
+
+      <div class="suggestions-body">
+        <section class="suggestions-compose-box">
+          <div class="compose-header">
+            <h3>New Suggestion</h3>
+            <button id="toggleComposeBtn" class="pill pill-sm" type="button">+ Add Idea</button>
+          </div>
+          <form id="composeForm" class="compose-form hidden">
+            <div class="form-row">
+              <input id="suggAuthorInput" class="text-input" type="text" placeholder="Your name (e.g. Sharona)" required />
+            </div>
+            <div class="form-row">
+              <input id="suggTitleInput" class="text-input" type="text" placeholder="Idea title or request…" required />
+            </div>
+            <div class="form-row">
+              <textarea id="suggDescInput" class="text-input textarea" rows="3" placeholder="Explain the suggestion, motivation, or specifics…"></textarea>
+            </div>
+            <div class="form-actions">
+              <button id="cancelComposeBtn" class="btn btn-ghost" type="button">Cancel</button>
+              <button type="submit" class="btn btn-primary">Submit Suggestion</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="suggestions-filter-bar">
+          <div class="filter-tabs" role="tablist">
+            <button class="filter-tab active" data-filter="all" type="button">All (<span id="countAll">0</span>)</button>
+            <button class="filter-tab" data-filter="new" type="button"><span class="status-indicator new"></span> New (<span id="countNew">0</span>)</button>
+            <button class="filter-tab" data-filter="in_progress" type="button"><span class="status-indicator in_progress"></span> In Progress (<span id="countProgress">0</span>)</button>
+            <button class="filter-tab" data-filter="done" type="button"><span class="status-indicator done"></span> Done (<span id="countDone">0</span>)</button>
+          </div>
+        </section>
+
+        <div id="suggestionsList" class="suggestions-list">
+          <!-- Suggestion items injected by app.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

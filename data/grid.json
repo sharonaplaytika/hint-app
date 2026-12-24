@@ -1,0 +1,818 @@
+{
+  "source": {
+    "kind": "miro-grid",
+    "boardUrl": "https://miro.com/app/board/uXjVNv2ep2s=/?moveToWidget=3458764673576361559",
+    "gridId": "3458764673576361559",
+    "artNote": "Row and column labels come from the Miro grid. A PNG inside a cell is a separate image, so Hint asks whether art already exists for the chosen theme instead of guessing from the label."
+  },
+  "themes": [
+    {
+      "id": "new-years",
+      "name": "New Years",
+      "table": "special"
+    },
+    {
+      "id": "lunar-chinese-golden-week",
+      "name": "Lunar / Chinese Golden Week",
+      "table": "special"
+    },
+    {
+      "id": "superbowl",
+      "name": "SuperBowl",
+      "table": "special"
+    },
+    {
+      "id": "valentine",
+      "name": "Valentine",
+      "table": "special"
+    },
+    {
+      "id": "carnival",
+      "name": "Carnival",
+      "table": "special"
+    },
+    {
+      "id": "st-patricks",
+      "name": "St. Patricks",
+      "table": "special"
+    },
+    {
+      "id": "women-day",
+      "name": "Women Day",
+      "table": "special"
+    },
+    {
+      "id": "easter",
+      "name": "Easter",
+      "table": "special"
+    },
+    {
+      "id": "april-fools",
+      "name": "April Fools",
+      "table": "special"
+    },
+    {
+      "id": "game-birthday",
+      "name": "Game Birthday",
+      "table": "special"
+    },
+    {
+      "id": "earth-day",
+      "name": "Earth Day",
+      "table": "special"
+    },
+    {
+      "id": "mother-day",
+      "name": "Mother Day",
+      "table": "special"
+    },
+    {
+      "id": "cinco-de-mayo",
+      "name": "Cinco De Mayo",
+      "table": "special"
+    },
+    {
+      "id": "workers-day",
+      "name": "Workers Day",
+      "table": "special"
+    },
+    {
+      "id": "japan-golden-week",
+      "name": "Japan Golden Week",
+      "table": "special"
+    },
+    {
+      "id": "memorial-day",
+      "name": "Memorial Day",
+      "table": "special"
+    },
+    {
+      "id": "fashion-day",
+      "name": "Fashion Day",
+      "table": "special"
+    },
+    {
+      "id": "father-day",
+      "name": "Father Day",
+      "table": "special"
+    },
+    {
+      "id": "pride",
+      "name": "Pride",
+      "table": "special"
+    },
+    {
+      "id": "4th-of-july",
+      "name": "4th of July",
+      "table": "special"
+    },
+    {
+      "id": "ollympic",
+      "name": "Ollympic",
+      "table": "special"
+    },
+    {
+      "id": "basstille-france",
+      "name": "Basstille (France)",
+      "table": "special"
+    },
+    {
+      "id": "christmas-in-july",
+      "name": "Christmas in july",
+      "table": "special"
+    },
+    {
+      "id": "friendship-day",
+      "name": "Friendship Day",
+      "table": "special"
+    },
+    {
+      "id": "back-to-school",
+      "name": "Back to School",
+      "table": "special"
+    },
+    {
+      "id": "labor-day",
+      "name": "Labor Day",
+      "table": "special"
+    },
+    {
+      "id": "oktoberfest",
+      "name": "Oktoberfest",
+      "table": "special"
+    },
+    {
+      "id": "columbus-day",
+      "name": "Columbus Day",
+      "table": "special"
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween",
+      "table": "special"
+    },
+    {
+      "id": "d-a-de-los-muertos",
+      "name": "Día de los Muertos",
+      "table": "special"
+    },
+    {
+      "id": "11-11",
+      "name": "11.11",
+      "table": "special"
+    },
+    {
+      "id": "veteran-day",
+      "name": "Veteran Day",
+      "table": "special"
+    },
+    {
+      "id": "thanks-giving",
+      "name": "Thanks Giving",
+      "table": "special"
+    },
+    {
+      "id": "black-friday",
+      "name": "Black Friday",
+      "table": "special"
+    },
+    {
+      "id": "cyber-monday",
+      "name": "Cyber Monday",
+      "table": "special"
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "table": "special"
+    },
+    {
+      "id": "superboal",
+      "name": "Superboal",
+      "table": "special"
+    },
+    {
+      "id": "world-cup-soccer",
+      "name": "World Cup / Soccer",
+      "table": "special"
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "table": "special"
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "table": "special"
+    },
+    {
+      "id": "spring",
+      "name": "Spring",
+      "table": "special"
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "table": "special"
+    },
+    {
+      "id": "elections-day",
+      "name": "Elections Day",
+      "table": "special"
+    },
+    {
+      "id": "tour-de-france",
+      "name": "Tour De France",
+      "table": "special"
+    },
+    {
+      "id": "formula-1",
+      "name": "Formula 1",
+      "table": "special"
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "table": "general"
+    },
+    {
+      "id": "casino",
+      "name": "Casino",
+      "table": "general"
+    },
+    {
+      "id": "clowns",
+      "name": "Clowns",
+      "table": "general"
+    },
+    {
+      "id": "amusement-park",
+      "name": "Amusement Park",
+      "table": "general"
+    },
+    {
+      "id": "hidden-treasure",
+      "name": "Hidden Treasure",
+      "table": "general"
+    },
+    {
+      "id": "camping--campfire",
+      "name": "Camping / Campfire",
+      "table": "general"
+    },
+    {
+      "id": "wonder-land",
+      "name": "Wonder Land",
+      "table": "general"
+    },
+    {
+      "id": "greek",
+      "name": "Greek",
+      "table": "general"
+    },
+    {
+      "id": "robbers",
+      "name": "Robbers",
+      "table": "general"
+    },
+    {
+      "id": "detective",
+      "name": "Detective",
+      "table": "general"
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber",
+      "table": "general"
+    },
+    {
+      "id": "picnic",
+      "name": "Picnic",
+      "table": "general"
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "table": "general"
+    },
+    {
+      "id": "baking",
+      "name": "Baking",
+      "table": "general"
+    },
+    {
+      "id": "candy",
+      "name": "Candy",
+      "table": "general"
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "table": "general"
+    },
+    {
+      "id": "underwater",
+      "name": "Underwater",
+      "table": "general"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "table": "general"
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "table": "general"
+    },
+    {
+      "id": "stone-age",
+      "name": "Stone Age",
+      "table": "general"
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "table": "general"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "table": "general"
+    },
+    {
+      "id": "lucky",
+      "name": "Lucky",
+      "table": "general"
+    },
+    {
+      "id": "fly",
+      "name": "Fly",
+      "table": "general"
+    },
+    {
+      "id": "art",
+      "name": "Art",
+      "table": "general"
+    },
+    {
+      "id": "wild-west",
+      "name": "Wild West",
+      "table": "general"
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "table": "general"
+    },
+    {
+      "id": "gamers",
+      "name": "Gamers",
+      "table": "general"
+    },
+    {
+      "id": "movie",
+      "name": "Movie",
+      "table": "general"
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure",
+      "table": "general"
+    },
+    {
+      "id": "lake-exparience",
+      "name": "Lake Exparience",
+      "table": "general"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "table": "general"
+    },
+    {
+      "id": "country-side--farm",
+      "name": "Country Side / Farm",
+      "table": "general"
+    },
+    {
+      "id": "costumes",
+      "name": "Costumes",
+      "table": "general"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "table": "general"
+    },
+    {
+      "id": "safari--wild-life",
+      "name": "Safari / Wild Life",
+      "table": "general"
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "table": "general"
+    },
+    {
+      "id": "the-80-s",
+      "name": "the 80's",
+      "table": "general"
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "table": "general"
+    },
+    {
+      "id": "pirate",
+      "name": "Pirate",
+      "table": "general"
+    },
+    {
+      "id": "new-user",
+      "name": "New User",
+      "table": "general"
+    }
+  ],
+  "contents": [
+    {
+      "id": "promotions-hero",
+      "name": "Promotions",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years",
+        "lunar-chinese-golden-week"
+      ]
+    },
+    {
+      "id": "sammy",
+      "name": "Sammy",
+      "category": "Other",
+      "presentThemeIds": []
+    },
+    {
+      "id": "sale-limited-offer",
+      "name": "Sale limited offer",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "gae",
+      "name": "GAE",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "rolling-triple",
+      "name": "Rolling Triple",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "tournament-race",
+      "name": "Tournament Race",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years",
+        "lunar-chinese-golden-week",
+        "superbowl",
+        "valentine",
+        "carnival",
+        "st-patricks",
+        "women-day",
+        "easter",
+        "april-fools",
+        "game-birthday",
+        "earth-day",
+        "mother-day",
+        "cinco-de-mayo",
+        "workers-day",
+        "japan-golden-week",
+        "memorial-day",
+        "fashion-day",
+        "father-day",
+        "pride",
+        "4th-of-july",
+        "ollympic",
+        "basstille-france",
+        "christmas-in-july",
+        "friendship-day",
+        "back-to-school",
+        "labor-day",
+        "oktoberfest",
+        "columbus-day",
+        "halloween",
+        "d-a-de-los-muertos",
+        "11-11",
+        "veteran-day",
+        "thanks-giving",
+        "black-friday",
+        "cyber-monday",
+        "christmas",
+        "superboal",
+        "world-cup-soccer",
+        "summer",
+        "winter"
+      ]
+    },
+    {
+      "id": "1-1",
+      "name": "1+1",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "1-2-1-to-3",
+      "name": "1+2 & 1 to 3",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "1-or-both-or-1ob-double-power",
+      "name": "1 Or Both ( or 1oB / Double Power)",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "po3-po4",
+      "name": "po3/po4",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "po6-buy-1-or-all",
+      "name": "PO6 - buy 1 or all",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "po9-with-collectable",
+      "name": "PO9 - with collectable",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "po13",
+      "name": "PO13",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "wof-wheel-of-furtune",
+      "name": "WOF (Wheel of Furtune)",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "sos-safe-or-surprise",
+      "name": "SOS - safe or surprise",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "1-2-surprize-2-1",
+      "name": "1,2,surprize! / 2+1",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "quest-reverse-quests-path-promotion",
+      "name": "Quest - Reverse Quests Path Promotion",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "puzzle",
+      "name": "Puzzle",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "mes-progressions",
+      "name": "MES progressions",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "totem-stoneblast",
+      "name": "Totem/ StoneBlast",
+      "category": "Promotion",
+      "presentThemeIds": null
+    },
+    {
+      "id": "safebox",
+      "name": "SafeBox",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "season-pass",
+      "name": "Season Pass",
+      "category": "Feature",
+      "presentThemeIds": [
+        "new-years",
+        "lunar-chinese-golden-week",
+        "superbowl"
+      ]
+    },
+    {
+      "id": "scratch-card",
+      "name": "Scratch Card",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "disco-offer",
+      "name": "Disco Offer",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "disco-spin",
+      "name": "Disco Spin",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "progress-pack",
+      "name": "Progress Pack",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "map-journey",
+      "name": "Map Journey",
+      "category": "Promotion",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "island-rush",
+      "name": "Island Rush",
+      "category": "Feature",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "partner",
+      "name": "Partner",
+      "category": "Mini Game",
+      "presentThemeIds": [
+        "new-years",
+        "lunar-chinese-golden-week",
+        "superbowl",
+        "valentine",
+        "carnival",
+        "st-patricks",
+        "women-day",
+        "easter",
+        "april-fools",
+        "game-birthday",
+        "earth-day",
+        "mother-day",
+        "cinco-de-mayo",
+        "workers-day",
+        "japan-golden-week",
+        "memorial-day",
+        "fashion-day",
+        "father-day",
+        "pride",
+        "4th-of-july",
+        "ollympic",
+        "basstille-france",
+        "christmas-in-july",
+        "friendship-day",
+        "back-to-school",
+        "labor-day",
+        "oktoberfest",
+        "columbus-day",
+        "halloween",
+        "d-a-de-los-muertos"
+      ]
+    },
+    {
+      "id": "trail",
+      "name": "Trail",
+      "category": "Mini Game",
+      "presentThemeIds": [
+        "new-years",
+        "lunar-chinese-golden-week",
+        "superbowl",
+        "valentine",
+        "carnival",
+        "st-patricks",
+        "women-day",
+        "easter",
+        "april-fools",
+        "game-birthday",
+        "earth-day",
+        "mother-day",
+        "cinco-de-mayo",
+        "workers-day",
+        "japan-golden-week",
+        "memorial-day",
+        "fashion-day",
+        "father-day",
+        "pride",
+        "4th-of-july",
+        "ollympic",
+        "basstille-france",
+        "christmas-in-july",
+        "friendship-day",
+        "back-to-school",
+        "labor-day",
+        "oktoberfest",
+        "columbus-day"
+      ]
+    },
+    {
+      "id": "furtune-chase",
+      "name": "Furtune Chase",
+      "category": "Mini Game",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "popping-craze",
+      "name": "Popping Craze",
+      "category": "Mini Game",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "dice",
+      "name": "Dice",
+      "category": "Feature",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "splash-screen",
+      "name": "Splash Screen",
+      "category": "Popup",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "splash-screen-2",
+      "name": "Splash Screen",
+      "category": "Popup",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "push-notification",
+      "name": "push notification",
+      "category": "Popup",
+      "presentThemeIds": [
+        "new-years"
+      ]
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "category": "Other",
+      "presentThemeIds": []
+    },
+    {
+      "id": "path",
+      "name": "Path",
+      "category": "Other",
+      "presentThemeIds": []
+    }
+  ],
+  "tables": [
+    {
+      "id": "special",
+      "name": "Table 1 - special themes",
+      "boardUrl": "https://miro.com/app/board/uXjVNv2ep2s=/?moveToWidget=3458764673576361559"
+    },
+    {
+      "id": "general",
+      "name": "Table 2 - general themes",
+      "boardUrl": "https://miro.com/app/board/uXjVNv2ep2s=/?moveToWidget=3458764666587896235"
+    }
+  ]
+}

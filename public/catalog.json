@@ -1,0 +1,241 @@
+{
+  "sourceFolder": "/Users/sharona/Downloads/monetization content",
+  "totalItems": 7,
+  "items": [
+    {
+      "id": "feature-dice",
+      "name": "Dice",
+      "category": "Feature",
+      "sourceZip": "feature/Dice.zip",
+      "fileCount": 72,
+      "psdFiles": [
+        "transition.psd",
+        "dice_popups.psd",
+        "dice_feature.psd",
+        "extended_view.psd",
+        "Communication_dice.psd",
+        "gold_introduction_popup_assets.psd"
+      ],
+      "pngCount": 62,
+      "hasPngExport": true,
+      "previewSource": "png",
+      "previewUrl": "previews/feature-dice.png",
+      "collectible": {
+        "name": "Collectable",
+        "imageUrl": "collectibles/feature-dice-collectible.png",
+        "detectedFrom": "collectable.png"
+      },
+      "defaultTitle": "Dice",
+      "themes": [
+        "Board Game",
+        "Classic",
+        "Gold VIP"
+      ],
+      "designElements": [
+        "Background",
+        "Badge",
+        "Board Tile",
+        "Character / Avatar",
+        "Collectible Token",
+        "Crown",
+        "Dice",
+        "Glow Effect",
+        "Gold / Metallic",
+        "Logo",
+        "Milestone / Progress",
+        "Popup Frame",
+        "Title Banner"
+      ]
+    },
+    {
+      "id": "feature-island-rush",
+      "name": "Island Rush",
+      "category": "Feature",
+      "sourceZip": "feature/Island Rush.zip",
+      "fileCount": 29,
+      "psdFiles": [
+        "Island_Rush.psd",
+        "Island Complete Donna.psd"
+      ],
+      "pngCount": 14,
+      "hasPngExport": true,
+      "previewSource": "png",
+      "previewUrl": "previews/feature-island-rush.png",
+      "collectible": {
+        "name": "Hammer",
+        "imageUrl": "collectibles/feature-island-rush-collectible.png",
+        "detectedFrom": "hammer.png"
+      },
+      "defaultTitle": "Island Rush",
+      "themes": [
+        "Tropical",
+        "Adventure",
+        "Island"
+      ],
+      "designElements": [
+        "Background",
+        "Badge",
+        "Character / Avatar",
+        "Hammer / Tool",
+        "Island",
+        "Logo",
+        "Reward Box",
+        "Tooltip"
+      ]
+    },
+    {
+      "id": "mini-game-amazing-trail",
+      "name": "Amazing Trail",
+      "category": "Mini Game",
+      "sourceZip": "mini game/Amazing Trail.zip",
+      "fileCount": 2,
+      "psdFiles": [
+        "Trail_Popups.psd",
+        "Trail_Template.psd"
+      ],
+      "pngCount": 0,
+      "hasPngExport": false,
+      "previewSource": "psd",
+      "previewUrl": "previews/mini-game-amazing-trail.png",
+      "collectible": {
+        "name": "Amazing Trail Token",
+        "imageUrl": null,
+        "detectedFrom": "PSD Only (No PNG export)"
+      },
+      "defaultTitle": "Amazing Trail",
+      "themes": [
+        "Adventure",
+        "Nature",
+        "Journey"
+      ],
+      "designElements": [
+        "Popup Frame",
+        "Trail / Path"
+      ]
+    },
+    {
+      "id": "mini-game-fortune-chase",
+      "name": "Fortune Chase",
+      "category": "Mini Game",
+      "sourceZip": "mini game/Fortune Chase.zip",
+      "fileCount": 3,
+      "psdFiles": [
+        "template_FC.psd",
+        "FC_Apploads.psd",
+        "Blur_Template.psd"
+      ],
+      "pngCount": 0,
+      "hasPngExport": false,
+      "previewSource": "psd",
+      "previewUrl": "previews/mini-game-fortune-chase.png",
+      "collectible": {
+        "name": "Fortune Chase Token",
+        "imageUrl": null,
+        "detectedFrom": "PSD Only (No PNG export)"
+      },
+      "defaultTitle": "Fortune Chase",
+      "themes": [
+        "Luck & Gold",
+        "Casino",
+        "Adventure"
+      ],
+      "designElements": [
+        "Blur Backdrop",
+        "Fortune / Luck"
+      ]
+    },
+    {
+      "id": "promotion-1-or-both",
+      "name": "1 or Both",
+      "category": "Promotion",
+      "sourceZip": "promotions/1 or Both.zip",
+      "fileCount": 9,
+      "psdFiles": [
+        "1_or_both.psd"
+      ],
+      "pngCount": 8,
+      "hasPngExport": true,
+      "previewSource": "png",
+      "previewUrl": "previews/promotion-1-or-both.png",
+      "collectible": {
+        "name": "Item 1",
+        "imageUrl": "collectibles/promotion-1-or-both-collectible.png",
+        "detectedFrom": "item_1.png"
+      },
+      "defaultTitle": "1 or Both",
+      "themes": [
+        "Sale / Offer",
+        "Choice",
+        "Classic"
+      ],
+      "designElements": [
+        "Badge",
+        "Offer Item",
+        "Sale Tag",
+        "Title Banner"
+      ]
+    },
+    {
+      "id": "promotion-1-2-surprise",
+      "name": "1,2 Surprise",
+      "category": "Promotion",
+      "sourceZip": "promotions/1,2 Surprise.zip",
+      "fileCount": 1,
+      "psdFiles": [
+        "12Surprise.psd"
+      ],
+      "pngCount": 0,
+      "hasPngExport": false,
+      "previewSource": "psd",
+      "previewUrl": "previews/promotion-1-2-surprise.png",
+      "collectible": {
+        "name": "1,2 Surprise Token",
+        "imageUrl": null,
+        "detectedFrom": "PSD Only (No PNG export)"
+      },
+      "defaultTitle": "1,2 Surprise",
+      "themes": [
+        "Mystery",
+        "Gift",
+        "Sale / Offer"
+      ],
+      "designElements": [
+        "Surprise / Mystery"
+      ]
+    },
+    {
+      "id": "promotion-map-journey",
+      "name": "Map Journey",
+      "category": "Promotion",
+      "sourceZip": "promotions/Map Journey.zip",
+      "fileCount": 21,
+      "psdFiles": [
+        "Quest_Map-Journey.psd"
+      ],
+      "pngCount": 10,
+      "hasPngExport": true,
+      "previewSource": "png",
+      "previewUrl": "previews/promotion-map-journey.png",
+      "collectible": {
+        "name": "Character",
+        "imageUrl": "collectibles/promotion-map-journey-collectible.png",
+        "detectedFrom": "character.png"
+      },
+      "defaultTitle": "Map Journey",
+      "themes": [
+        "Adventure",
+        "Quest",
+        "Travel"
+      ],
+      "designElements": [
+        "Background",
+        "Badge",
+        "Character / Avatar",
+        "Frame / Border",
+        "Map / Path",
+        "Milestone / Progress",
+        "Title Banner"
+      ]
+    }
+  ]
+}
